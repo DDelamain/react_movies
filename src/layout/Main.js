@@ -3,26 +3,23 @@ import './Main.css';
 import MovieList from '../components/MovieList';
 import Preloader from '../components/Preloader';
 
-class Main extends React.Component
-{
+class Main extends React.Component {
 	state =
 		{
-			movies:[]
+			movies: []
 		}
-	componentDidMount()
-	{
-		fetch('https://www.omdbapi.com/?t=The%20Transporter&apikey=ee17850a')
+	componentDidMount() {
+		fetch('http://www.omdbapi.com/?s=The%20Transporter&apikey=94dbc433')
 			.then(response => response.json())
-			.then(data => this.setState({movies:data.Search}))
+			.then(data => this.setState({ movies: data.Search }))
 	}
-	render()
-	{
+	render() {
 		return (
 			<main>
 				{
-				this.state.movies.length==0 ?
-				<Preloader/> :
-				<MovieList movies={this.state.movies} />
+					this.state.movies.length == 0 ?
+						<Preloader /> :
+						<MovieList movies={this.state.movies} />
 				}
 			</main>
 		)

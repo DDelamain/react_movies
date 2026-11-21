@@ -1,17 +1,16 @@
 import './MovieList.css';
 import Movie from './Movie';
 
-function MovieList() {
+function MovieList(props) {
 	return (
 		<div className="movies">
 			{
 				props.movies.map
-				(
-					movie =>
-					{
-						return <Movie key={movie.imdbID} {...movie} />
-					}
-				)
+					(
+						movie => {
+							return <Movie key={movie.imdbID} {...movie} />
+						}
+					)
 			}
 		</div>
 	)

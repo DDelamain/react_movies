@@ -1,10 +1,9 @@
 import './Footer.css';
 
-function Footer()
-{
+function Footer() {
 	return (
 		<footer>
-			Copyright &copy; &#8213; {new Date().getFullYear}
+			Copyright &copy; &#8213; {new Date().getFullYear()}
 		</footer>
 	)
 }
